@@ -4,7 +4,9 @@
 ![Flask](https://img.shields.io/badge/Flask-2.0+-green.svg)
 ![NLTK](https://img.shields.io/badge/NLTK-3.8+-orange.svg)
 ![React](https://img.shields.io/badge/React-18.0+-61DAFB.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+<img width="1493" height="885" alt="image" src="https://github.com/user-attachments/assets/423a6117-0b5f-420f-8f22-8b51147df1a4" />
+
 
 A real-time sentiment analysis web application that classifies text into positive, negative, or neutral categories using Natural Language Processing (NLP) and the NLTK VADER sentiment analyzer.
 
